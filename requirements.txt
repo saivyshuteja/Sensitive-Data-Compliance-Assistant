@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+chromadb
+faiss-cpu
+sentence-transformers
+python-dotenv
+pandas
+pymupdf
+pypdf
+tiktoken
+python-docx
+reportlab
+plotly
