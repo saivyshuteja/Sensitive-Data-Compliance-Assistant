@@ -32,8 +32,7 @@ The **Sensitive Data Compliance Assistant** automates this process by analyzing 
 
 ### Live Application
 
-
-
+https://sensitive-data-compliance-assistant-qysjnen3w8qmabkynyxarp.streamlit.app/
 
 
 
